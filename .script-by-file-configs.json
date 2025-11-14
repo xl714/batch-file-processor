@@ -1,0 +1,47 @@
+[
+  {
+    "input_dir": "/projects/report-api/scripts/one_shot/aif_domains/data3",
+    "output_dir": "/projects/report-api/scripts/one_shot/aif_domains/data3/output",
+    "project_base_dir": "/projects/report-api",
+    "result_filename_pattern": "{input_stem}.google_business_profiles.csv",
+    "command_template": ".venv/bin/python -m scripts.one_shot.aif_domains.check_domain_has_google_business_account --file={input_path} --domain-column=Domain",
+    "include_pattern": "*.csv",
+    "recursive": false
+  },
+  {
+    "input_dir": "/home/xlanglois/projects/report-api/scripts/one_shot/aif_domains/data",
+    "output_dir": "/home/xlanglois/projects/report-api/scripts/one_shot/aif_domains/data2/output",
+    "project_base_dir": "/projects/report-api",
+    "result_filename_pattern": "{input_stem}.google_business_profiles.csv",
+    "command_template": ".venv/bin/python -m scripts.one_shot.aif_domains.check_domain_has_google_business_account --file={input_path} --domain-column=Domain",
+    "include_pattern": "*.csv",
+    "recursive": false
+  },
+  {
+    "input_dir": "/home/xlanglois/projects/report-api/scripts/one_shot/aif_domains/data_test",
+    "output_dir": "/home/xlanglois/projects/report-api/scripts/one_shot/aif_domains/data_test/output",
+    "project_base_dir": "/projects/report-api",
+    "result_filename_pattern": "{input_stem}.google_business_profiles.csv",
+    "command_template": ".venv/bin/python -m scripts.one_shot.aif_domains.check_domain_has_google_business_account --file={input_path} --domain-column=Domain",
+    "include_pattern": "*.csv",
+    "recursive": false
+  },
+  {
+    "input_dir": "/home/xlanglois/projects/report-api/scripts/one_shot/aif_domains/data2",
+    "output_dir": "/home/xlanglois/projects/report-api/scripts/one_shot/aif_domains/data_test/output",
+    "project_base_dir": "/projects/report-api",
+    "result_filename_pattern": "{input_stem}.google_business_profiles.csv",
+    "command_template": ".venv/bin/python -m scripts.one_shot.aif_domains.check_domain_has_google_business_account --file={input_path} --domain-column=Domain",
+    "include_pattern": "*.csv",
+    "recursive": false
+  },
+  {
+    "input_dir": "/home/xlanglois/projects/report-api/scripts/one_shot/aif_domains/data_test",
+    "output_dir": "/home/xlanglois/projects/report-api/scripts/one_shot/aif_domains/data_test/output",
+    "project_base_dir": "/projects/report-api",
+    "result_filename_pattern": "{input_stem}.google_business_profiles.csv",
+    "command_template": ".venv/bin/python -m scripts.one_shot.aif_domains.check_domain_has_google_business_account --file={input_path} --domain-column=Domain",
+    "include_pattern": "*.csv",
+    "recursive": false
+  }
+]
